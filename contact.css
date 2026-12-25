@@ -1,0 +1,51 @@
+/* Contact page only */
+.contact-page .ct{--head:"Archivo",var(--font-display);--pad:clamp(1.25rem,5vw,5.5rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;max-width:none;margin:0;padding:0}
+.contact-page .ct aside{padding:clamp(3.5rem,7vw,7rem) var(--pad);background:#0a0a0a;border-radius:0;gap:3.5rem;animation:enter .5s var(--ease) both}
+.contact-page .ct-panel{display:flex;align-items:center;justify-content:center;padding:clamp(3rem,6vw,6rem) var(--pad);animation:enter .5s .1s var(--ease) both}
+.contact-page .kicker{display:flex;align-items:center;gap:.75rem;margin-bottom:1.25rem;font:600 .75rem/1.4 var(--head);font-stretch:112%;letter-spacing:.2em;text-transform:uppercase;color:#b5b5b5}
+.contact-page .kicker::before{content:"";width:2rem;height:2px;background:currentColor}
+.contact-page .ct h1,.contact-page .ct h2{font-family:var(--head);font-stretch:118%;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:1.08}
+.contact-page .ct h1{font-size:clamp(2rem,4.2vw,3.75rem);max-width:10em}
+.contact-page .ct-intro>p:last-child{margin-top:1.5rem;max-width:28rem;line-height:1.7;color:#bbb}
+
+.contact-page .ct-list{list-style:none;border-top:1px solid #fff2}
+.contact-page .ct aside a{display:flex;align-items:center;gap:1.25rem;padding:1.4rem .25rem;border:0;border-bottom:1px solid #fff2;border-radius:0;color:#ccc;transition:background-color .25s,padding .25s}
+.contact-page .ct aside a::after{content:"";width:.5rem;height:.5rem;margin-left:auto;flex:none;border:solid #fff;border-width:1.5px 1.5px 0 0;rotate:45deg;transition:translate .25s}
+.contact-page .ct aside a:hover{background:#fff1;padding-inline:1rem}
+.contact-page .ct aside a:hover::after{translate:.2rem -.2rem}
+.contact-page .ct aside svg{width:1.5rem;height:1.5rem;flex:none;fill:none;stroke:#fff;stroke-width:1.4;stroke-linejoin:round}
+.contact-page .ct aside b{font-size:1rem;font-weight:600;opacity:1;color:#fff;margin-bottom:.25rem}
+.contact-page .ct :focus-visible{outline-offset:3px}
+.contact-page .ct aside :focus-visible{outline-color:#fff}
+
+.contact-page .ct form.contact{width:100%;max-width:38rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem 1.25rem;padding:0;border:0;border-radius:0}
+.contact-page .ct form h2{grid-column:1/-1;font-size:clamp(1.5rem,2.4vw,2.25rem)}
+.contact-page .ct form .ct-note{font-size:.875rem;line-height:1.6;color:#5c5c5c}
+.contact-page .ct form h2+.ct-note{margin:-.75rem 0 .5rem}
+.contact-page .ct label{align-content:start;gap:.5rem;font:600 .875rem var(--font-body);min-width:0}
+.contact-page .ct .contact input,.contact-page .ct .contact textarea{margin:0;padding:1rem;background:#f4f4f4;border:1px solid transparent;border-bottom-color:#767676;border-radius:2px;font-weight:400}
+.contact-page .ct .contact input:hover,.contact-page .ct .contact textarea:hover{background:#eee}
+.contact-page .ct .contact input:focus,.contact-page .ct .contact textarea:focus{background:#fff;border-color:#111;box-shadow:0 0 0 1px #111}
+.contact-page .ct .contact ::placeholder{color:#6b6b6b}
+.contact-page .ct .contact [aria-invalid="true"]{border:2px solid #111}
+.contact-page .ct .contact .button{grid-column:1/-1;justify-self:start;min-height:3.25rem;padding:0 2.5rem;border-radius:2px;font-size:.9rem;letter-spacing:.02em;text-transform:none}
+.contact-page .ct .contact .ct-note:not(h2+p){margin-top:-.75rem}
+.contact-page .ct .contact [role=status]:not(:empty){border-radius:2px}
+
+@media (max-width:75rem){
+  .contact-page .ct form.contact{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:62rem){
+  .contact-page .ct{--pad:1.75rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .contact-page .ct-panel{align-items:flex-start}
+  .contact-page .ct h1{font-size:2rem}
+}
+@media (max-width:47.99rem){
+  .contact-page .ct{--pad:1.25rem;grid-template-columns:minmax(0,1fr)}
+  .contact-page .ct aside{gap:2.5rem;padding-block:3rem}
+  .contact-page .ct-panel{padding-block:3rem}
+  .contact-page .ct .contact .button{justify-self:stretch;justify-content:center}
+}
+.contact-page .ct .contact .button:hover{translate:none}
+.contact-page .footer{margin-top:0}
+.contact-page .ct h1{text-wrap:balance}

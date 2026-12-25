@@ -1,0 +1,127 @@
+/* Homepage redesign layer. Loaded after styles.css, by index.html only. */
+.home{--head:"Archivo",var(--font-display);--ink:#0a0a0a;--grey:#5c5c5c;--line:#e4e4e4;--space:clamp(4rem,8vw,7.5rem);color:var(--ink)}
+.home main h1,.home main h2,.home main h3{font-family:var(--head);font-stretch:118%;text-wrap:balance}
+.home main section:not(.hero) h2{font-size:clamp(1.9rem,3.6vw,3.25rem);font-weight:600;line-height:1.08;letter-spacing:-.025em}
+.home :focus-visible{outline-color:currentColor}
+
+/* Hero */
+.home .hero{height:clamp(36rem,46vw,46rem);padding:3rem var(--gutter) 4.5rem}
+.home .hero::after{background:linear-gradient(90deg,#000a,#0003 55%,#0001),linear-gradient(0deg,#0008,#0000 45%)}
+.home .hero .slides{width:100%;margin:0;align-self:stretch;flex:1}
+.home .hero .slide{align-items:flex-start;justify-content:flex-end;text-align:left}
+.home .hero .slide:first-child{align-items:center;justify-content:center;text-align:center}
+.home .hero .eyebrow{font-size:.95rem;letter-spacing:0;text-transform:none;font-weight:500}
+.home .hero .eyebrow::before{display:none}
+.home .hero-title{--size-hero:clamp(2.25rem,4.4vw,4.25rem);max-width:11em;font-weight:700;line-height:1.02;text-transform:none}
+.home .slide:not(:first-child) .hero-title{max-width:7.5em}
+.home .hero .hero-text{max-width:24rem}
+.home .hero .button{border-radius:2px;letter-spacing:.02em;text-transform:none;font-size:.9rem}
+.home .hero .button:hover{background:#000;color:#fff}
+
+/* Shop by category */
+.home .categories{padding:var(--space) var(--gutter);text-align:left}
+.home .categories .tabs{justify-content:flex-start;gap:2rem;margin:2rem -4px 3rem;border-bottom:1px solid var(--line)}
+.home .categories .tabs button{font-size:.95rem;color:var(--grey);min-height:3rem}
+.home .categories .tabs button[aria-pressed="true"]{color:var(--ink)}
+.home .categories .tiles{justify-content:flex-start;max-width:none;gap:2.5rem 1.5rem}
+.home .categories .tiles li{width:calc((100% - 6rem)/5);max-width:13rem}
+.home .categories .tiles a{font-size:.9rem;color:var(--ink)}
+
+/* Top picks */
+.home .picks{padding-top:var(--space);background:#0a0a0a;text-align:left;font-family:var(--font-body)}
+.home .picks h2,.home .picks .pick-tabs{margin-inline:var(--gutter)}
+.home .picks .pick-tabs{justify-content:flex-start;margin-top:1.75rem;border-bottom:1px solid #fff2}
+.home .picks .pick-slider{padding:2.5rem var(--gutter) var(--space)}
+.home .picks .niche{flex-basis:clamp(16rem,22vw,21rem)}
+.home .picks .cell{border-radius:2px;padding:1.25rem}
+.home .picks .tag{margin-top:1.1rem;color:#bbb;font-size:.875rem}
+.home .picks .tag b{display:block;font:500 .95rem/1.45 var(--font-body);color:#fff;margin-bottom:.4rem}
+.home .pick-slider-controls{justify-content:flex-end}
+
+/* Free installation */
+.home .install{grid-template-columns:1fr 1.15fr 1fr;margin:0;padding:var(--space) var(--gutter);gap:clamp(1rem,2vw,2rem);background:#f3f3f3;border-radius:0}
+.home .install img{min-height:24rem;aspect-ratio:4/5}
+.home .install div{align-items:flex-start;text-align:left;padding:1rem clamp(0rem,2vw,2rem)}
+.home .install h2 span{font:inherit;color:inherit}
+.home .install p{color:var(--grey);line-height:1.7}
+.home .install b{color:var(--ink);font-weight:600;margin-top:.5rem}
+.home .install a{border-radius:2px;text-transform:none;letter-spacing:.02em;padding:1rem 2.25rem}
+
+/* Shop by activity */
+.home .activities{padding:var(--space) 0;font-family:var(--font-body)}
+.home .activities .act-intro p{display:block;margin-top:.75rem;font-size:1rem;color:var(--grey)}
+.home .arc .shot{border-radius:4px}
+.home .arc .shot{position:relative}
+.home .arc .activity-name{position:absolute;left:1rem;right:1rem;bottom:1rem;z-index:1;display:block;margin:0;padding:0;background:none;border-radius:0;color:#fff;font-size:1.05rem;font-weight:600;text-align:left;text-shadow:0 1px 8px #000c}
+.home .arc-btn{border-color:var(--ink);transition:background-color .25s,color .25s}
+.home .arc-btn:hover{background:var(--ink);color:#fff}
+.home .act-copy{margin:2rem var(--gutter) 0;padding:0;max-width:34rem;color:var(--grey);font-size:1.05rem}
+.home .arc-all{margin:1.5rem var(--gutter) 0;border:1px solid var(--ink);border-radius:2px;padding:.9rem 1.75rem;font-weight:600;font-size:.9rem;transition:background-color .25s,color .25s}
+.home .arc-all:hover{background:var(--ink);color:#fff}
+
+/* Shop The Look */
+.home .look{padding:var(--space) var(--gutter);background:#0a0a0a;color:#fff;text-align:left}
+.home .look .look-sub{color:#aaa;margin:.75rem 0 0}
+.home .look .look-grid{max-width:none;margin-top:3rem}
+.home .look-tile{border-radius:3px}
+.home .look-card{border-radius:2px;color:var(--ink);text-align:left}
+
+/* Journal */
+.home .journal{padding:var(--space) var(--gutter);background:#fff}
+.home .journal-head{align-items:flex-end;margin-bottom:3rem;padding-bottom:2rem;border-bottom:1px solid var(--line)}
+.home .journal-head h2{flex-basis:100%}
+.home .journal ul{gap:2.5rem 2rem}
+.home .journal .thumb,.home .journal img{border-radius:3px}
+.home .journal .topic{text-transform:none;letter-spacing:0;font-size:.85rem;font-weight:500;margin-top:1.25rem}
+.home .journal h3{font-stretch:105%;font-weight:600}
+
+@media (max-width:62rem){
+  .home .install{grid-template-columns:1fr 1fr}
+  .home .install div{grid-column:1/-1;grid-row:1;padding:0 0 1.5rem}
+  .home .install img{min-height:0}
+  .home .categories .tiles li{width:calc((100% - 4.5rem)/4)}
+}
+@media (max-width:47.99rem){
+  .home .hero{height:30rem;min-height:30rem;padding:1.5rem 1.25rem 2rem}
+  .home .hero::after{background:linear-gradient(0deg,#000c,#0002 70%)}
+  .home .hero .slide,.home .hero .slide:first-child{align-items:flex-start;justify-content:flex-end;text-align:left}
+  .home .hero .hero-text{font-size:.9rem;line-height:1.5}
+  .home .hero .button{min-height:2.75rem}
+}
+@media (max-width:40rem){
+  .home .categories .tabs{justify-content:flex-start;gap:1.5rem}
+  .home .categories .tabs button{white-space:nowrap}
+  .home .categories .tiles{gap:1.75rem 1rem}
+  .home .categories .tiles li{width:calc((100% - 2rem)/3)}
+  .home .picks .niche{flex-basis:min(74vw,19rem)}
+}
+
+/* Heading system: wide heavy uppercase, small label with a short rule, quiet description */
+.home main h1.hero-title,.home main h2.hero-title,.home main section:not(.hero) h2{font-family:var(--head);font-stretch:118%;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:1.08}
+.home main section:not(.hero) h2{font-size:clamp(1.6rem,3.1vw,2.75rem)}
+.home main p.kicker.kicker.kicker,.home .hero .slide .eyebrow{display:flex;align-items:center;gap:.75rem;flex:none;margin:0 0 1rem;font:600 .75rem/1.4 var(--head);font-stretch:112%;letter-spacing:.2em;text-transform:uppercase;color:#5c5c5c}
+.home main p.kicker::before,.home .hero .slide .eyebrow::before{content:"";display:block;width:2rem;height:2px;background:currentColor}
+.home .picks p.kicker.kicker.kicker,.home .look p.kicker.kicker.kicker{color:#b5b5b5}
+.home .picks p.kicker.kicker.kicker{margin-inline:var(--gutter)}
+.home .hero .slide .eyebrow{color:#fff}
+.home main h1.hero-title,.home main h2.hero-title{--size-hero:clamp(2rem,3.8vw,3.6rem);max-width:16em;margin-top:0}
+.home main .slide:not(:first-child) h2.hero-title{max-width:10em}
+.home .hero .hero-text{margin-top:1.25rem}
+.home .activities .act-intro p:not(.kicker),.home .look .look-sub,.home .journal-head p:not(.kicker),.home .install p:not(.kicker){font-size:1rem;font-weight:400;line-height:1.7;margin-top:.9rem}
+.home .journal-head{row-gap:0}
+
+/* Shop by category: circular image wells only */
+.home .categories .tiles li{width:11rem}
+.home .categories .tiles span{width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#f2f2f2;margin-bottom:1rem;transition:background-color .3s,box-shadow .3s}
+.home .categories .tiles img{position:absolute;inset:0;width:100%;height:100%;padding:11%;object-fit:contain;object-position:center;mix-blend-mode:multiply;filter:brightness(1.09) contrast(1.02)}
+.home .categories .tiles a:hover span{background:#ececec}
+.home .categories .tiles a:hover img{scale:1.08}
+
+@media (max-width:62rem){.home .categories .tiles li{width:calc((100% - 4.5rem)/4)}}
+@media (max-width:47.99rem){.home main h1.hero-title,.home main h2.hero-title{--size-hero:clamp(1.5rem,7.2vw,2.25rem)}}
+@media (max-width:40rem){.home .categories .tiles li{width:calc((100% - 2rem)/3)}}
+
+/* Hero: every slide centred, on all screen sizes */
+.home .hero .slide,.home .hero .slide:first-child{align-items:center;justify-content:center;text-align:center}
+.home .hero .slide .eyebrow{justify-content:center}
+.home .hero::after{background:rgb(0 0 0/.5)}
